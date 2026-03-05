@@ -7,11 +7,11 @@ protected:
 
 public:
     void setMarks(int m1, int m2) {
-        this->m1 = m1;   // this pointer
+        this->m1 = m1;   
         this->m2 = m2;
     }
 
-    virtual void calculateTotal() = 0;   // Pure virtual
+    virtual void calculateTotal() = 0;   
 };
 
 class SchoolStudent : public Student {
@@ -31,7 +31,7 @@ public:
 };
 
 int main() {
-    Student* s;   // Dynamic binding
+    Student* s;   
 
     SchoolStudent s1;
     CollegeStudent s2;
@@ -46,4 +46,5 @@ int main() {
     s->calculateTotal();
 
     return 0;
+
 }
